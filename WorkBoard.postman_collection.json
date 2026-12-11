@@ -1,0 +1,26 @@
+{
+  "info": {
+    "name": "WorkBoard Task API",
+    "description": "Starter requests for the WorkBoard REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List tasks",
+      "request": {"method": "GET", "url": "http://localhost:5000/api/tasks"}
+    },
+    {
+      "name": "Create task",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {"mode": "raw", "raw": "{\n  \"title\": \"Complete milestone documentation\",\n  \"description\": \"Prepare the report\",\n  \"priority\": \"High\"\n}"},
+        "url": "http://localhost:5000/api/tasks"
+      }
+    },
+    {
+      "name": "Task summary",
+      "request": {"method": "GET", "url": "http://localhost:5000/api/tasks/summary"}
+    }
+  ]
+}
